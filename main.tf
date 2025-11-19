@@ -15,10 +15,10 @@ terraform {
   required_version = ">= 1.1.0"
 
   cloud {
-    organization = "REPLACE_ME"
-
+    organization = "DevOps_As_A_Way"
     workspaces {
-      name = "gh-actions-demo"
+      project = "learn-terraform"
+      name = "learn-terraform-github-actions"
     }
   }
 }
